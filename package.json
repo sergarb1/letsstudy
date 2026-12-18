@@ -19,7 +19,7 @@
     "@quasar/extras": "^1.17.0",
     "quasar": "^2.36.0",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.7.1"
   },
   "devDependencies": {
     "@babel/core": "^7.29.19",
